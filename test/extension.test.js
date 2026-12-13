@@ -29,11 +29,11 @@ describe('getExtension', () => {
         });
 
         // invalid input should be treated as "no extension".
-        it.skip('returns an empty string for null (issue #3)', () => {
+        it.skip('returns an empty string for null (issue #1)', () => {
             expect(getExtension(null)).to.equal('');
         });
 
-        it.skip('returns an empty string for undefined (issue #3)', () => {
+        it.skip('returns an empty string for undefined (issue #1)', () => {
             expect(getExtension(undefined)).to.equal('');
         });
     });
