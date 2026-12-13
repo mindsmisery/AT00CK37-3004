@@ -1,3 +1,7 @@
+/**
+ * Unit tests for validation/numberValidationUtils.js (isInteger).
+ * Requirement for validating integer values within application.
+ */
 import { expect } from 'chai';
 import { isInteger } from '../src/validation/numberValidationUtils.js';
 
