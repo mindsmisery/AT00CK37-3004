@@ -1,5 +1,5 @@
 import { expect } from 'chai';
-import { isInteger } from '../src/validation/numberValidationUtils';
+import { isInteger } from '../src/validation/numberValidationUtils.js';
 
 describe('isInteger', () => {
   it('should return true for integer values', () => {
